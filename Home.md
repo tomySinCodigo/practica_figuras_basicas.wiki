@@ -42,5 +42,18 @@ ademas de agregar vistas `Listado`, `Estado Tarea` y `Fecha Limite`
 
 ya se asigno la tareas en `estado tareas` para completar los `issues`
 
+### Resolviendo `issues`
+cerrar el issue por medio de la vista `board` arrastrando la tarea a `done`
+
+![Image](https://github.com/user-attachments/assets/4a8b8311-beee-436e-8335-c16f83d37a1d)
+
+cerrar por medio de un comentario en el `issue`
+
+![Image](https://github.com/user-attachments/assets/3dc2242d-071a-4085-b15c-82231183434d)
+
+ademas se puede cerrar directamente desde el comentario del `pull-request` y el resultado se ve reflejado e el proyecto
+
+![Image](https://github.com/user-attachments/assets/cd864fa1-f7cc-4603-810f-68607bb89dba)
+
 
 
