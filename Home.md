@@ -32,6 +32,15 @@ Ya cree el proyecto le agregue lo campos de `prioridad`y `fecha limite`
 
 ![Image](https://github.com/user-attachments/assets/70cea493-85e7-48bf-9d8e-aef68567310f)
 
+ademas de agregar vistas `Listado`, `Estado Tarea` y `Fecha Limite`
+
+![Image](https://github.com/user-attachments/assets/56da7594-46a7-4f72-83c4-5761d692583a)
+
+![Image](https://github.com/user-attachments/assets/af0072eb-a26f-4ef6-b8b3-f3c22e5b182d)
+
+![Image](https://github.com/user-attachments/assets/3b4dd166-be6d-43ae-97e7-db6059116efd)
+
+ya se asigno la tareas en `estado tareas` para completar los `issues`
 
 
 
