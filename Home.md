@@ -27,7 +27,9 @@ crear o usar `pull-request`, `issues`, `github-actions`, `proyects`, `labels`, `
 - [x] agregarle una wiki
 
 ### Crear proyecto
+
 Ya cree el proyecto le agregue lo campos de `prioridad`y `fecha limite`
+
 ![Image](https://github.com/user-attachments/assets/70cea493-85e7-48bf-9d8e-aef68567310f)
 
 
