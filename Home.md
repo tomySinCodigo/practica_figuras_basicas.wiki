@@ -63,5 +63,37 @@ ademas se puede cerrar directamente desde el comentario del `pull-request` y el 
 
 ![Image](https://github.com/user-attachments/assets/cd864fa1-f7cc-4603-810f-68607bb89dba)
 
+#### creacion de `issue` desde una plantilla
+
+he creado dos plantillas `Bug Report` y `Feature Request`
+
+![Image](https://github.com/user-attachments/assets/07af1702-9d69-42b4-82cc-b4a90f61937d)
+
+### Milestones `graficar lineas`
+
+este se compone de tres tarea sobre lineas (2 abiertos, 1 cerrado)
+
+![Image](https://github.com/user-attachments/assets/cf6c7b4f-b3db-4dbd-b15c-bbbe883edc56)
+
+
+### Crear Workflows
+
+#### para ejecutar el Test
+
+consiste en ejecutar el archivo `test.py` y se generara un `artifact` con los resultados del **test**
+
+![Image](https://github.com/user-attachments/assets/b3e040d0-6999-4be7-8e4d-77f1adbd5121)
+
+se ejecuto de forma correcta generando el `artifact` **test gen**, los actions de marketplace que use fueron `checkout@v4` y `setup-python@v5` 
+
+#### para crear Discussion
+
+para crear una discusion con el tema  de los ultimos 5 commits, para esto necesite crear un token PAT y crear variables de repositorio
+
+![Image](https://github.com/user-attachments/assets/6ea24d0b-d2e4-4934-9dea-3b349df79eeb)
+
+se ejecuto de forma correcta generando el tema en `Discussion` en la categoria `ultimos-commits`
+
+
 
 
